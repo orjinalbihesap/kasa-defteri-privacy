@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gizlilik Politikası — Kasa | Blue Pax Gate Studio</title>
+  <meta name="description" content="Kasa (tr.esnaf.kasa) uygulaması gizlilik politikası. Blue Pax Gate Studio." />
+  <style>
+    :root {
+      --ink: #1a2e28;
+      --ink-soft: #3d5a50;
+      --brand: #1f3d36;
+      --paper: #f7faf7;
+      --line: rgba(31, 61, 54, 0.14);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      color: var(--ink);
+      line-height: 1.55;
+      background:
+        radial-gradient(100% 60% at 0% 0%, #d7e8dc 0%, transparent 50%),
+        linear-gradient(180deg, #e8efe9 0%, #dfe8e2 100%);
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    .card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 28px 24px 32px;
+      box-shadow: 0 16px 40px rgba(26, 46, 40, 0.08);
+    }
+    .eyebrow {
+      margin: 0 0 8px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: clamp(1.75rem, 5vw, 2.1rem);
+      color: var(--brand);
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+    .meta {
+      margin: 0 0 22px;
+      color: var(--ink-soft);
+      font-size: 0.95rem;
+    }
+    h2 {
+      margin: 22px 0 8px;
+      font-size: 1.15rem;
+      color: var(--brand);
+    }
+    p, li { margin: 0 0 10px; }
+    ul { padding-left: 1.2em; margin: 0 0 10px; }
+    a { color: var(--brand); font-weight: 600; }
+    .note {
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      font-size: 0.9rem;
+      color: var(--ink-soft);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <article class="card">
+      <p class="eyebrow">Blue Pax Gate Studio</p>
+      <h1>Gizlilik Politikası</h1>
+      <p class="meta">
+        Uygulama: <strong>Kasa</strong> (paket adı: <code>tr.esnaf.kasa</code>)<br />
+        Son güncelleme: 8 Aralık 2026
+      </p>
+
+      <p>
+        Bu gizlilik politikası, Blue Pax Gate Studio tarafından sunulan Android uygulaması
+        <strong>Kasa</strong> için geçerlidir. Kasa; esnafın günlük kasa, veresiye ve not kayıtlarını
+        yönetmesine yardımcı olan bir defter uygulamasıdır.
+      </p>
+
+      <h2>1. Toplanan veriler ve saklama</h2>
+      <p>
+        Kasa’da girdiğiniz kasa hareketleri, veresiye kayıtları ve notlar
+        <strong>yalnızca cihazınızda</strong> saklanır (cihaz üzerindeki yerel depolama).
+        Bu defter verileri Blue Pax Gate Studio sunucularına gönderilmez; hesabınız yoktur,
+        uygulama içi kayıt / giriş zorunluluğu yoktur.
+      </p>
+      <ul>
+        <li>Sunucuya yüklenen kişisel defter içeriği yoktur.</li>
+        <li>Veriler cihazınızda kalır; uygulamayı silerseniz yerel kayıtlar da silinebilir.</li>
+        <li>İsteğe bağlı yedekleme özelliği bu sürümde sunulmuyorsa, yedek sizin sorumluluğunuzdadır.</li>
+      </ul>
+
+      <h2>2. Hesap ve kimlik</h2>
+      <p>
+        Kasa, Blue Pax Gate Studio adına kullanıcı hesabı oluşturmaz. Ad, e-posta veya telefon
+        numaranızı defter işlevi için bizden talep etmeyiz.
+      </p>
+
+      <h2>3. Reklamlar (Google AdMob)</h2>
+      <p>
+        Uygulamada reklam gösterimi için <strong>Google AdMob</strong> kullanılabilir.
+        Reklamlar etkin olduğunda Google, reklamların sunulması, ölçülmesi ve dolandırıcılığın
+        önlenmesi amacıyla cihazınızda reklam kimliği (AAID / Advertising ID) ve benzeri teknik
+        bilgileri işleyebilir. Bu işlem Google’ın reklam ve gizlilik politikalarına tabidir.
+      </p>
+      <ul>
+        <li>Defter içeriğiniz (kasa / veresiye / not metinleri) reklam amacıyla tarafımızca Google’a iletilmez.</li>
+        <li>Test reklam kimlikleri kullanıldığında da AdMob SDK’sı cihazda bulunabilir; canlı reklam birimleri açıldığında Google’ın reklam işleme kuralları geçerli olur.</li>
+        <li>Reklam tercihlerinizi Android ayarlarından (reklam kimliği / ilgi alanı reklamları) sınırlandırabilirsiniz.</li>
+      </ul>
+      <p>
+        Google’ın gizlilik bilgileri:
+        <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">policies.google.com/privacy</a>
+        · AdMob:
+        <a href="https://support.google.com/admob/answer/6128543" rel="noopener noreferrer" target="_blank">AdMob ve gizlilik</a>
+      </p>
+
+      <h2>4. İnternet erişimi</h2>
+      <p>
+        Uygulama internet iznine sahip olabilir (örneğin reklamların yüklenmesi veya WebView bileşenleri).
+        Defter verilerinizin çevrimdışı saklanması, internet bağlantısı olmadığı anlamına gelmez;
+        reklam veya sistem bileşenleri çevrimiçi hizmetlere bağlanabilir.
+      </p>
+
+      <h2>5. Çocuklar</h2>
+      <p>
+        Kasa bir iş / esnaf aracıdır; 13 yaşın altındaki çocuklara yönelik tasarlanmamıştır.
+        Bilerek çocuklardan kişisel veri toplamayız.
+      </p>
+
+      <h2>6. Haklarınız ve kontrol</h2>
+      <ul>
+        <li>Yerel defter kayıtlarını uygulama içinden silebilir veya uygulamayı kaldırabilirsiniz.</li>
+        <li>Cihaz ayarlarından reklam kimliğini sıfırlayabilir veya kişiselleştirilmiş reklamları kısıtlayabilirsiniz.</li>
+      </ul>
+
+      <h2>7. Politika değişiklikleri</h2>
+      <p>
+        Bu metni güncelleyebiliriz. Önemli değişikliklerde bu sayfadaki “Son güncelleme” tarihini yenileriz.
+        Google Play üzerinden dağıtılan sürümlerde güncel politika bağlantısı mağaza kaydında yer alır.
+      </p>
+
+      <h2>8. İletişim</h2>
+      <p>
+        Gizlilik ile ilgili sorularınız için:<br />
+        <strong>Blue Pax Gate Studio</strong><br />
+        E-posta: <a href="mailto:zero.baris@gmail.com">zero.baris@gmail.com</a><br />
+        Uygulama: Kasa · paket <code>tr.esnaf.kasa</code>
+      </p>
+
+      <p class="note">
+        Bu sayfa bilgilendirme amaçlıdır. Yürürlükteki mevzuat (KVKK ve ilgili düzenlemeler dahil)
+        kapsamındaki haklarınız saklıdır.
+      </p>
+    </article>
+  </main>
+</body>
+</html>
